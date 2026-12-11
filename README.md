@@ -79,8 +79,8 @@ Each release includes:
 [English](#axepta-online--prestashop-payment-module) | **Français**
 
 ![License](https://img.shields.io/badge/License-MIT-green)
-![PHP](https://img.shields.io/badge/PHP-%3E=7.2-blue)
-![PrestaShop](https://img.shields.io/badge/PrestaShop-1.7.7%20%E2%86%92%209.1-orange)
+![PHP](https://img.shields.io/badge/PHP-%3E=7.2%20%E2%86%92%208.5-blue)
+![PrestaShop](https://img.shields.io/badge/PrestaShop-1.7.7%20%E2%86%92%209.2-orange)
 ![Release](https://img.shields.io/github/v/release/AxeptaBNPParibas/AxeptaOnline-Prestashop-plugin)
 ![Downloads](https://img.shields.io/github/downloads/AxeptaBNPParibas/AxeptaOnline-Prestashop-plugin/total)
 
